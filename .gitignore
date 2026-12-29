@@ -1,0 +1,11 @@
+/dist/
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+*.png
+!docs/*.png
+.DS_Store
+Thumbs.db
